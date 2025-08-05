@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on NLP based projects<br>👯 I’m looking to collaborate on Projects based on AIML<br>🌱 I’m currently learning NLP and LLM's
+🔭 I’m currently working on LLM's based projects<br>👯 I’m looking to collaborate on Projects based on AIML<br>
 
 
 ## 🌐 Socials:
